@@ -1,4 +1,4 @@
-// ANTIPATTERN — slide 5 / chaos.
+// ANTIPATTERN — chaos.
 // chaosContacts also re-fetches the account record (it doesn't need it, but the dev
 // added it "just in case") AND its own contacts list AND listens for window events.
 // On save in a sibling, this component re-fetches both lists. Sometimes the order

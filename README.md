@@ -4,7 +4,7 @@
 
 An empty SFDX starter where Claude Code enforces the **3 decisions** every LWC project secretly depends on — Communication, State, Responsibility — and keeps your code on the AppExchange security-review track from day one.
 
-If you scanned the QR from the *"LWC projects don't fail because of the framework"* talk, you're in the right place. Clone this, open it in Claude Code, and your next LWC component starts with the right questions instead of the right syntax.
+Clone it, open the folder in Claude Code, and your next LWC component starts with the right questions instead of the right syntax.
 
 ---
 
@@ -68,32 +68,15 @@ Most AppExchange products run in both **Lightning Locker** (strict sandbox, prox
 
 ---
 
-## Slide → toolkit mapping (Czech Dreamin talk)
+## Concept index
 
-| Slide | Idea | Where it lives in this repo |
-|---|---|---|
-| 1–3 | Hook: projects fail from unmade decisions, not the framework | `CLAUDE.md` (project DNA section) |
-| 4 | Monolith antipattern | `examples/monolith-antipattern/` |
-| 5 | Chaos antipattern | `examples/chaos-antipattern/` |
-| 6 | Two worlds, one codebase | `.claude/skills/locker-lwr-compat/`, `/locker-check` |
-| 7 | The problem is unmade decisions | `lwc-architect` agent (refuses to design without 3 answers) |
-| 8 | The 3 decisions framework | `/decide`, `lwc-3-decisions` skill |
-| 9–12 | Communication | `/decide` Decision 1, `lwc-3-decisions` skill |
-| 13–17 | State | `/decide` Decision 2, `lwc-3-decisions` skill |
-| 18–20 | Responsibility | `/decide` Decision 3, `lwc-3-decisions` skill |
-| 21–22 | Atomic components / your product | `examples/atomic-good/` |
-| 23–24 | Decide before coding | Soft-prompt hook in `.claude/settings.json` |
-| 25 | Resources & prompts | This repo |
-| 26 | Decisions scale systems | The whole toolkit |
-
-Full version: [`docs/talk-mapping.md`](docs/talk-mapping.md).
+Where each idea lives as a working artifact: [`docs/concepts.md`](docs/concepts.md). Maps the 3 decisions, the two failure modes, the two-runtime concern, and the AppExchange-readiness tiers to the specific skills, commands, and examples in this repo.
 
 ---
 
 ## What's NOT in here
 
 - Real product code — `force-app/` is empty on purpose. This is your starter.
-- Licensed material — no slides, no recordings.
 - Salesforce CLI — install separately (`npm i -g @salesforce/cli`).
 - A specific AppExchange package — bring your own.
 
@@ -114,4 +97,4 @@ Full version: [`docs/talk-mapping.md`](docs/talk-mapping.md).
 
 ## License
 
-MIT. Use it, fork it, ship with it. The only ask: keep `docs/talk-mapping.md` if you fork, so people who scanned the QR can trace it back to the talk.
+MIT. Use it, fork it, ship with it.

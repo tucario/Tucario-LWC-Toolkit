@@ -1,4 +1,4 @@
-// ANTIPATTERN — slide 5 / chaos.
+// ANTIPATTERN — chaos.
 // chaosHeader fetches its own account AND listens for window events from siblings.
 // Two sources of truth (the wire AND the window event AND the shared cache).
 // Reaches across into a sibling via document.querySelector. Locker breaks this silently.

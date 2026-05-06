@@ -1,14 +1,12 @@
-# Monolith Antipattern (Slide 4)
-
-> *"You add more features… more logic… and suddenly you have a component that does everything — and nobody wants to touch it."*
+# Monolith Antipattern
 
 One component. Fetches the account. Fetches the contacts. Renders the header. Renders the contacts list. Renders the edit form. Handles the save. Handles navigation. ~200 lines, 7 event handlers, 3 wires, 1 imperative call. Works on day one. Untouchable by sprint 6.
 
 ---
 
-## Which slide this dramatizes
+## What this dramatizes
 
-Slide 4 — the monolith failure mode. The component grew organically: each new requirement just got added inside. There was never a moment where someone asked "should this be a new component, or part of this one?" — so the answer to that question, every time, became "part of this one."
+The monolith failure mode. The component grew organically: each new requirement just got added inside. There was never a moment where someone asked "should this be a new component, or part of this one?" — so the answer to that question, every time, became "part of this one."
 
 ---
 

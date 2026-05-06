@@ -1,6 +1,4 @@
-# Chaos Antipattern (Slide 5)
-
-> *"You split everything into smaller components… and suddenly they don't communicate properly anymore. Everything talks to everything."*
+# Chaos Antipattern
 
 This example dramatizes the failure mode that's *worse than the monolith*: nominally split into "atomic" components, but the splitting was done without the 3 decisions. Each component fetches its own data. They communicate via `window.dispatchEvent` and `window.addEventListener`. They `querySelector` across each other. The wiring is invisible and the data goes inconsistent the moment any of them mutates anything.
 
@@ -8,9 +6,9 @@ This is what happens when a team hears "split your monolith" and skips the harde
 
 ---
 
-## Which slide this dramatizes
+## What this dramatizes
 
-Slide 5 — chaos. The team reacted to the monolith problem by extracting components, but never asked the 3 decisions. The result is a worse version of the monolith because at least the monolith was readable top-to-bottom. The chaos version requires a debugger and stamina.
+Chaos. The team reacted to the monolith problem by extracting components, but never asked the 3 decisions. The result is a worse version of the monolith because at least the monolith was readable top-to-bottom. The chaos version requires a debugger and stamina.
 
 ---
 

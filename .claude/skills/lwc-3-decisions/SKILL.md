@@ -5,7 +5,7 @@ description: Soft-prompt the LWC author with three load-bearing architectural qu
 
 # The 3 Decisions Skill — Communication, State, Responsibility
 
-This is the load-bearing skill of the toolkit. It encodes the framework from the Czech Dreamin talk *"LWC projects don't fail because of the framework — they fail because of decisions nobody made"*. The skill exists because LWC apps almost never fail from missing features in the framework. They fail because nobody made these three decisions consciously, so the team made them by accident a hundred times in slightly different ways.
+This is the load-bearing skill of the toolkit. It encodes the rule that LWC apps almost never fail from missing features in the framework — they fail because nobody made these three decisions consciously, so the team made them by accident a hundred times in slightly different ways.
 
 Your job when this skill activates: walk the author through the three decisions in **soft-prompt mode** before letting LWC code be written or substantially changed. Always elaborate first, then ask. Always allow skip, and always note the skip in the final response so the team has an audit trail of the call.
 
@@ -76,7 +76,7 @@ When uncertain, ask one clarifying line ("Is this a contract change or just inte
 > Who owns this data — this component, a parent, a wire adapter (which one), a shared service, or `getRecord`'s cache?
 
 **What to flag in the author's answer:**
-- "Each component fetches it separately" → flag. That's duplicate data — the slide-14 antipattern. Suggest one of the acceptable shapes.
+- "Each component fetches it separately" → flag. That's the duplicate-data antipattern. Suggest one of the acceptable shapes.
 - "I'll cache it in a module-level variable" → acceptable but explicitly a service-module pattern. Flag the lifecycle (when does it invalidate? what triggers a re-fetch?).
 - "@wire with the same parameters in two components" → fine; LDS deduplicates. Confirm both components actually read the same shape.
 - Silence / "I'll figure it out" → soft-skip. Note in the response what you're going to assume — usually `@wire(getRecord)` for record data, imperative for everything else — so the inference is visible.

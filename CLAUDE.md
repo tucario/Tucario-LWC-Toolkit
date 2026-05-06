@@ -4,7 +4,7 @@ This repo is an empty SFDX starter wired with Claude Code skills, agents, and sl
 
 > **Frameworks don't scale systems. Decisions do.**
 
-The toolkit was first shared at Czech Dreamin alongside the talk *"LWC projects don't fail because of the framework — they fail because of decisions nobody made"*. Slide-by-slide mapping in `docs/talk-mapping.md`.
+Concept-by-concept index of the toolkit lives in `docs/concepts.md`.
 
 ---
 
@@ -121,8 +121,8 @@ This is by design. The point is to make the decision conscious, not to gate-keep
 ## Key files
 
 - `CLAUDE.md` — this file
-- `README.md` — public landing (the QR target)
-- `docs/talk-mapping.md` — slide → toolkit feature mapping
+- `README.md` — public landing
+- `docs/concepts.md` — concept → toolkit feature mapping
 - `examples/` — three reference patterns (monolith antipattern, chaos antipattern, atomic good)
 - `.claude/skills/` — skills that auto-trigger
 - `.claude/agents/lwc-architect.md` — the architect agent
@@ -144,10 +144,10 @@ Source knowledge:
 - Salesforce AppExchange Security Review documentation
 - Salesforce AppExchange Success Blueprint (Stefaniak, Packt 2023)
 - Lightning Locker / LWR runtime differences
-- The 3-decisions framework from the Czech Dreamin talk
+- The 3-decisions framework (Communication / State / Responsibility)
 
 ---
 
-## License & attribution
+## License
 
-Free to use. Originally built and shared by Michal Bajdek (Tucario) at Czech Dreamin. If you fork it, keep `docs/talk-mapping.md` so attendees who scanned the QR can find the source talk.
+MIT. Free to use, fork, ship with.

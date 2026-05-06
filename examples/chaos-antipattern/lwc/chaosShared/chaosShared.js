@@ -1,4 +1,4 @@
-// ANTIPATTERN — slide 5 / chaos.
+// ANTIPATTERN — chaos.
 // Shared utility module with global mutable state. Don't.
 //
 // What's wrong:

@@ -1,4 +1,4 @@
-// ANTIPATTERN — slide 5 / chaos.
+// ANTIPATTERN — chaos.
 // chaosEditForm has its OWN copy of the account (third source of truth), persists via
 // updateRecord, then publishes via window.dispatchEvent so siblings can re-fetch.
 // In Locker, the window event won't reach cross-namespace listeners — silent breakage.

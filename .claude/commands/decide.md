@@ -58,4 +58,4 @@ This command is the explicit, user-triggered version of the `lwc-3-decisions` sk
 
 ## Why this command exists
 
-In the talk this toolkit was born from, slide 24 says "Decide before coding." This command is that slide as a tool. It exists to convert a soft instinct ("we should think this through") into a concrete artifact (the decisions block in chat history). The artifact is the contribution — not the answers themselves, which the team already knew, but the act of having stated them out loud and on the record.
+The mantra is *decide before coding.* This command turns a soft instinct ("we should think this through") into a concrete artifact (the decisions block in chat history, plus the saved note in `docs/decisions/`). The artifact is the contribution — not the answers themselves, which the team often already knew, but the act of having stated them out loud and on the record.

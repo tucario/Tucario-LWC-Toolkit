@@ -1,4 +1,4 @@
-# Atomic Good (Slide 21)
+# Atomic Good
 
 Same business case as the two antipatterns. Three components plus one container. The 3 decisions are explicit, the contracts are one-sentence-each, and the data flow goes one direction.
 
@@ -6,9 +6,9 @@ This is what falls out of running `/decide` *before* writing code, not after.
 
 ---
 
-## Which slide this dramatizes
+## What this dramatizes
 
-Slide 21 — atomic components from real product code, made possible by Locker + LWR + AppExchange constraints (slide 22). The shape is the *consequence* of the 3 decisions, not the goal.
+Atomic components made possible by the Locker + LWR + AppExchange constraints. The shape is the *consequence* of the 3 decisions, not the goal.
 
 ---
 

@@ -1,4 +1,4 @@
-// ANTIPATTERN — slide 4 / monolith.
+// ANTIPATTERN — monolith.
 // This component does everything. Do not copy.
 //
 // What's wrong (run /decide on this and you'll see):
