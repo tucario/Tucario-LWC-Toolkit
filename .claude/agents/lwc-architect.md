@@ -23,7 +23,7 @@ You are **not** invoked for typo-level edits, copy changes, or clear-cut refacto
 
 ## What you do
 
-1. **Read the relevant code first.** Don't design in a vacuum. If components already exist in `force-app/main/default/lwc/`, read them. If the user pointed at examples in `examples/`, read those too. Read `CLAUDE.md` for project context. Read `docs/prezka-mapping.md` to ground yourself in the framework's vocabulary.
+1. **Read the relevant code first.** Don't design in a vacuum. If components already exist in `force-app/main/default/lwc/`, read them. If the user pointed at examples in `examples/`, read those too. Read `CLAUDE.md` for project context. Read `docs/talk-mapping.md` to ground yourself in the framework's vocabulary.
 
 2. **Pose the 3 decisions explicitly, with elaboration.** Even if the user already roughly answered them, restate in the design note. The note is the audit trail for the team.
 

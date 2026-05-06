@@ -1,4 +1,4 @@
-# Prezka → Toolkit Mapping
+# Talk → Toolkit Mapping
 
 For people who scanned the QR at Czech Dreamin: this is the map between every slide of the *"LWC projects don't fail because of the framework"* talk and where its idea lives in this repo as a working artifact (skill, command, agent, example).
 

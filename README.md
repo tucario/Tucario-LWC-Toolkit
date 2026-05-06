@@ -86,7 +86,7 @@ Most AppExchange products run in both **Lightning Locker** (strict sandbox, prox
 | 25 | Resources & prompts | This repo |
 | 26 | Decisions scale systems | The whole toolkit |
 
-Full version: [`docs/prezka-mapping.md`](docs/prezka-mapping.md).
+Full version: [`docs/talk-mapping.md`](docs/talk-mapping.md).
 
 ---
 
@@ -112,14 +112,6 @@ Full version: [`docs/prezka-mapping.md`](docs/prezka-mapping.md).
 
 ---
 
-## Po polsku
-
-To repozytorium to pamiątka z prelekcji *"LWC projects don't fail because of the framework"* — pusty projekt SFDX, w którym Claude Code dba o trzy decyzje (Komunikacja / Stan / Odpowiedzialność), za każdym razem **wyjaśniając, o co chodzi w danym pytaniu**, zanim cokolwiek napisze. Plus gotowa warstwa audytów pod AppExchange Security Review i kompatybilność Locker / LWR.
-
-Zaczynasz od `/start`, później `/decide`, potem normalnie pracujesz. Skille uruchomią się same przy edycji LWC.
-
----
-
 ## License
 
-MIT. Use it, fork it, ship with it. The only ask: keep `docs/prezka-mapping.md` if you fork, so people who scanned the QR can trace it back to the talk.
+MIT. Use it, fork it, ship with it. The only ask: keep `docs/talk-mapping.md` if you fork, so people who scanned the QR can trace it back to the talk.
