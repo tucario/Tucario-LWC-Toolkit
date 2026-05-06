@@ -1,0 +1,12 @@
+<template>
+  <template if:true={open}>
+    <div class="slds-modal slds-fade-in-open">
+      <div class="slds-modal__container">
+        <lightning-input label="Name" value={name} onchange={handleNameChange}></lightning-input>
+        <lightning-input label="Industry" value={industry} onchange={handleIndustryChange}></lightning-input>
+        <lightning-button label="Save" variant="brand" onclick={handleSave} disabled={saving}></lightning-button>
+        <lightning-button label="Cancel" onclick={handleClose}></lightning-button>
+      </div>
+    </div>
+  </template>
+</template>

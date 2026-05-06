@@ -1,0 +1,7 @@
+<template>
+  <template if:true={localCopy}>
+    <h2>{localCopy.fields.Name.value}</h2>
+    <p>{localCopy.fields.Industry.value}</p>
+    <lightning-button label="Edit" onclick={handleEditClick}></lightning-button>
+  </template>
+</template>

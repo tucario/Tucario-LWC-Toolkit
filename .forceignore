@@ -1,0 +1,24 @@
+# List files or directories below to ignore them when running force:source:push, force:source:pull, and force:source:status
+# More information: https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_exclude_source.htm
+#
+
+package.xml
+
+# LWC configuration files
+**/jsconfig.json
+**/.eslintrc.json
+
+# LWC Jest
+**/__tests__/**
+
+node_modules/
+
+# Examples are teaching fixtures only — never deploy.
+# They reference Apex classes that don't exist (AccountMonolithController, AccountSummaryController).
+examples/
+
+# Toolkit framework — Claude Code metadata, never deploy to a Salesforce org.
+.claude/
+docs/
+CLAUDE.md
+

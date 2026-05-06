@@ -1,0 +1,28 @@
+<template>
+  <lightning-card title="Account Summary">
+    <template if:true={account.error}>
+      <p class="slds-p-around_medium slds-text-color_error">
+        Could not load account.
+      </p>
+    </template>
+
+    <template if:true={headerData}>
+      <template if:false={editing}>
+        <c-account-summary-header data={headerData} onedit={handleEdit}></c-account-summary-header>
+      </template>
+      <template if:true={editing}>
+        <c-account-summary-edit-form
+          initial-values={editInitialValues}
+          saving={saving}
+          onsave={handleSave}
+          oncancel={handleCancelEdit}
+        ></c-account-summary-edit-form>
+      </template>
+
+      <c-account-summary-contacts
+        account-id={recordId}
+        oncontactselect={handleContactSelect}
+      ></c-account-summary-contacts>
+    </template>
+  </lightning-card>
+</template>

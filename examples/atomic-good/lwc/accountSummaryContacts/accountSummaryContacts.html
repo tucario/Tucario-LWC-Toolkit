@@ -1,0 +1,19 @@
+<template>
+  <div class="slds-p-around_medium">
+    <h3 class="slds-text-heading_small">Contacts</h3>
+    <template if:true={isLoading}><p>Loading…</p></template>
+    <template if:true={contacts.error}>
+      <p class="slds-text-color_error">Could not load contacts.</p>
+    </template>
+    <template if:true={isEmpty}><p>No related contacts.</p></template>
+    <template if:true={contacts.data}>
+      <ul>
+        <template for:each={contacts.data} for:item="c">
+          <li key={c.Id}>
+            <a href="javascript:void(0);" data-id={c.Id} onclick={handleContactClick}>{c.Name}</a>
+          </li>
+        </template>
+      </ul>
+    </template>
+  </div>
+</template>

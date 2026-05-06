@@ -1,0 +1,52 @@
+<template>
+  <lightning-card title="Account Summary (monolith antipattern)">
+    <template if:true={account}>
+      <div class="slds-p-around_medium">
+        <template if:false={editMode}>
+          <h2 class="slds-text-heading_medium">{account.fields.Name.value}</h2>
+          <p>Industry: {account.fields.Industry.value}</p>
+          <p>Owner: {account.fields.Owner.value.fields.Name.value}</p>
+          <p>Phone: {account.fields.Phone.value}</p>
+          <p>Website: {account.fields.Website.value}</p>
+          <lightning-button label="Edit" onclick={handleEnterEdit}></lightning-button>
+          <lightning-button label="Toggle advanced" onclick={handleToggleAdvanced}></lightning-button>
+        </template>
+
+        <template if:true={editMode}>
+          <lightning-input label="Name" value={editName} onchange={handleNameChange}></lightning-input>
+          <lightning-input label="Industry" value={editIndustry} onchange={handleIndustryChange}></lightning-input>
+          <lightning-input label="Phone" value={editPhone} onchange={handlePhoneChange}></lightning-input>
+          <lightning-input label="Website" value={editWebsite} onchange={handleWebsiteChange}></lightning-input>
+          <template if:true={validationErrors.name}><p class="slds-text-color_error">{validationErrors.name}</p></template>
+          <template if:true={validationErrors.phone}><p class="slds-text-color_error">{validationErrors.phone}</p></template>
+          <template if:true={validationErrors.website}><p class="slds-text-color_error">{validationErrors.website}</p></template>
+          <lightning-button label="Save" variant="brand" onclick={handleSave} disabled={saving}></lightning-button>
+          <lightning-button label="Cancel" onclick={handleCancelEdit}></lightning-button>
+        </template>
+      </div>
+
+      <div class="slds-p-around_medium">
+        <h3 class="slds-text-heading_small">Contacts</h3>
+        <lightning-input label="Search" type="search" value={searchTerm} onchange={handleSearchChange}></lightning-input>
+        <template if:true={contactsLoading}><p>Loading…</p></template>
+        <template if:true={contactsError}><p class="slds-text-color_error">{contactsError}</p></template>
+        <template if:false={contactsLoading}>
+          <ul>
+            <template for:each={filteredContacts} for:item="c">
+              <li key={c.Id}>
+                <a href="javascript:void(0);" data-id={c.Id} onclick={handleNavigateToContact}>{c.Name}</a>
+                — {c.Email} — {c.Phone}
+                <lightning-button-icon
+                  icon-name="utility:delete"
+                  alternative-text="Delete"
+                  data-id={c.Id}
+                  onclick={handleDeleteContact}
+                ></lightning-button-icon>
+              </li>
+            </template>
+          </ul>
+        </template>
+      </div>
+    </template>
+  </lightning-card>
+</template>

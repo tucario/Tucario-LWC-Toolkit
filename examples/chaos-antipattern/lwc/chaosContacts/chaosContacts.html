@@ -1,0 +1,13 @@
+<template>
+  <template if:true={accountName}>
+    <h3>Contacts for {accountName}</h3>
+  </template>
+  <template if:true={loading}><p>Loading…</p></template>
+  <template if:false={loading}>
+    <ul>
+      <template for:each={contacts} for:item="c">
+        <li key={c.Id}>{c.Name}</li>
+      </template>
+    </ul>
+  </template>
+</template>
